@@ -1,6 +1,6 @@
 /* generated locally; do not add API keys */
 window.ACCOUNTS_DATA = {
-  "updatedAt": "2026-12-08T08:45:15.922Z",
+  "updatedAt": "2026-12-08T09:00:15.886Z",
   "total": 16,
   "items": [
     {
@@ -93,12 +93,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 5383,
-      "todayErrors": 0,
-      "weekRequests": 25970,
+      "todayRequests": 5739,
+      "todayErrors": 1,
+      "weekRequests": 26327,
       "fiveHour": 0,
-      "weekly": 81,
-      "fiveHourResetAt": "2026-12-08T16:45:10+08:00",
+      "weekly": 83,
+      "fiveHourResetAt": "2026-12-08T17:00:10+08:00",
       "weeklyResetAt": "2026-12-10T15:26:48+08:00"
     },
     {
@@ -112,8 +112,8 @@ window.ACCOUNTS_DATA = {
       "weekRequests": 31557,
       "fiveHour": 0,
       "weekly": 100,
-      "fiveHourResetAt": "2026-12-08T16:45:09+08:00",
-      "weeklyResetAt": "2026-12-10T15:27:13+08:00"
+      "fiveHourResetAt": "2026-12-08T17:00:10+08:00",
+      "weeklyResetAt": "2026-12-10T15:27:14+08:00"
     },
     {
       "id": 50,
@@ -121,12 +121,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 1336,
+      "todayRequests": 1394,
       "todayErrors": 0,
-      "weekRequests": 6384,
+      "weekRequests": 6442,
       "fiveHour": 0,
-      "weekly": 55,
-      "fiveHourResetAt": "2026-12-08T16:45:11+08:00",
+      "weekly": 56,
+      "fiveHourResetAt": "2026-12-08T17:00:11+08:00",
       "weeklyResetAt": "2026-12-10T15:38:44+08:00"
     },
     {
@@ -135,12 +135,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 1912,
+      "todayRequests": 2021,
       "todayErrors": 0,
-      "weekRequests": 8441,
+      "weekRequests": 8550,
       "fiveHour": 0,
-      "weekly": 63,
-      "fiveHourResetAt": "2026-12-08T16:45:09+08:00",
+      "weekly": 64,
+      "fiveHourResetAt": "2026-12-08T17:00:09+08:00",
       "weeklyResetAt": "2026-12-10T15:38:14+08:00"
     },
     {
@@ -149,12 +149,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 950,
+      "todayRequests": 992,
       "todayErrors": 2,
-      "weekRequests": 3287,
+      "weekRequests": 3329,
       "fiveHour": 0,
       "weekly": 19,
-      "fiveHourResetAt": "2026-12-08T16:45:12+08:00",
+      "fiveHourResetAt": "2026-12-08T17:00:12+08:00",
       "weeklyResetAt": "2026-12-10T15:42:03+08:00"
     },
     {
@@ -163,12 +163,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 2896,
+      "todayRequests": 2938,
       "todayErrors": 1,
-      "weekRequests": 12478,
+      "weekRequests": 12520,
       "fiveHour": 0,
-      "weekly": 76,
-      "fiveHourResetAt": "2026-12-08T16:45:10+08:00",
+      "weekly": 77,
+      "fiveHourResetAt": "2026-12-08T17:00:10+08:00",
       "weeklyResetAt": "2026-12-10T15:38:06+08:00"
     },
     {
@@ -177,12 +177,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 379,
-      "todayErrors": 23,
-      "weekRequests": 2895,
+      "todayRequests": 401,
+      "todayErrors": 26,
+      "weekRequests": 2917,
       "fiveHour": 0,
       "weekly": 14,
-      "fiveHourResetAt": "2026-12-08T16:45:10+08:00",
+      "fiveHourResetAt": "2026-12-08T17:00:11+08:00",
       "weeklyResetAt": "2026-12-10T15:27:20+08:00"
     },
     {
@@ -205,12 +205,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 432,
-      "todayErrors": 25,
-      "weekRequests": 2488,
+      "todayRequests": 453,
+      "todayErrors": 26,
+      "weekRequests": 2509,
       "fiveHour": 0,
       "weekly": 15,
-      "fiveHourResetAt": "2026-12-08T16:45:10+08:00",
+      "fiveHourResetAt": "2026-12-08T17:00:10+08:00",
       "weeklyResetAt": "2026-12-10T15:27:13+08:00"
     },
     {
