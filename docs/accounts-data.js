@@ -1,6 +1,6 @@
 /* generated locally; do not add API keys */
 window.ACCOUNTS_DATA = {
-  "updatedAt": "2026-12-26T10:00:15.779Z",
+  "updatedAt": "2026-12-26T10:15:15.926Z",
   "total": 16,
   "items": [
     {
@@ -9,12 +9,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 127,
+      "todayRequests": 137,
       "todayErrors": 0,
-      "weekRequests": 127,
+      "weekRequests": 137,
       "fiveHour": 0,
-      "weekly": 1,
-      "fiveHourResetAt": "2026-12-26T18:00:12+08:00",
+      "weekly": 2,
+      "fiveHourResetAt": "2026-12-26T18:15:12+08:00",
       "weeklyResetAt": "2027-01-02T09:00:13+08:00"
     },
     {
@@ -98,7 +98,7 @@ window.ACCOUNTS_DATA = {
       "weekRequests": 288,
       "fiveHour": 0,
       "weekly": 2,
-      "fiveHourResetAt": "2026-12-26T18:00:09+08:00",
+      "fiveHourResetAt": "2026-12-26T18:15:09+08:00",
       "weeklyResetAt": "2027-01-02T09:00:11+08:00"
     },
     {
@@ -107,12 +107,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 449,
+      "todayRequests": 486,
       "todayErrors": 0,
-      "weekRequests": 449,
+      "weekRequests": 487,
       "fiveHour": 0,
       "weekly": 3,
-      "fiveHourResetAt": "2026-12-26T18:00:11+08:00",
+      "fiveHourResetAt": "2026-12-26T18:15:11+08:00",
       "weeklyResetAt": "2027-01-02T09:15:13+08:00"
     },
     {
@@ -121,12 +121,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 147,
+      "todayRequests": 181,
       "todayErrors": 0,
-      "weekRequests": 147,
+      "weekRequests": 181,
       "fiveHour": 0,
       "weekly": 1,
-      "fiveHourResetAt": "2026-12-26T18:00:09+08:00",
+      "fiveHourResetAt": "2026-12-26T18:15:09+08:00",
       "weeklyResetAt": "2027-01-02T09:00:11+08:00"
     },
     {
@@ -135,12 +135,12 @@ window.ACCOUNTS_DATA = {
       "group": "",
       "status": "active",
       "schedulable": true,
-      "todayRequests": 202,
+      "todayRequests": 226,
       "todayErrors": 0,
-      "weekRequests": 202,
+      "weekRequests": 227,
       "fiveHour": 0,
       "weekly": 0,
-      "fiveHourResetAt": "2026-12-26T18:00:12+08:00",
+      "fiveHourResetAt": "2026-12-26T18:15:12+08:00",
       "weeklyResetAt": "2027-01-02T09:00:14+08:00"
     },
     {
@@ -154,7 +154,7 @@ window.ACCOUNTS_DATA = {
       "weekRequests": 0,
       "fiveHour": 0,
       "weekly": 0,
-      "fiveHourResetAt": "2026-12-26T18:00:10+08:00",
+      "fiveHourResetAt": "2026-12-26T18:15:10+08:00",
       "weeklyResetAt": "2027-01-02T09:00:12+08:00"
     },
     {
@@ -182,8 +182,8 @@ window.ACCOUNTS_DATA = {
       "weekRequests": 24,
       "fiveHour": 0,
       "weekly": 1,
-      "fiveHourResetAt": "2026-12-26T18:00:11+08:00",
-      "weeklyResetAt": "2026-12-27T09:45:12+08:00"
+      "fiveHourResetAt": "2026-12-26T18:15:12+08:00",
+      "weeklyResetAt": "2026-12-27T09:45:13+08:00"
     },
     {
       "id": 53,
@@ -210,8 +210,8 @@ window.ACCOUNTS_DATA = {
       "weekRequests": 2,
       "fiveHour": 0,
       "weekly": 1,
-      "fiveHourResetAt": "2026-12-26T18:00:10+08:00",
-      "weeklyResetAt": "2027-01-02T08:00:48+08:00"
+      "fiveHourResetAt": "2026-12-26T18:15:10+08:00",
+      "weeklyResetAt": "2027-01-02T08:00:47+08:00"
     },
     {
       "id": 54,
